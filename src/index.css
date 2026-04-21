@@ -1,0 +1,32 @@
+:root {
+  --bg: #f5f5f4;
+  --surface: rgba(255, 255, 255, 0.96);
+  --surface-muted: #f6f7f8;
+  --surface-hover: #f3f4f6;
+  --surface-active: #eef2f7;
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --text-tertiary: #8b949e;
+  --border: #e5e7eb;
+  --border-strong: #cbd5e1;
+  font-family: 'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  color: var(--text-primary);
+  background:
+    linear-gradient(180deg, #fafaf9 0%, #f1f5f9 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 360px;
+  min-width: 360px;
+  min-height: 520px;
+}
+
+body {
+  margin: 0;
+}
