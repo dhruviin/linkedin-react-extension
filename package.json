@@ -1,8 +1,14 @@
 {
   "name": "linkedin-react-extension",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "author": "Dhruvin (https://github.com/dhruviin)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dhruviin/linkedin-react-extension.git"
+  },
+  "homepage": "https://github.com/dhruviin/linkedin-react-extension#readme",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
